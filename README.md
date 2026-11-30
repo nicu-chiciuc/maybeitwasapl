@@ -13,8 +13,7 @@ The rest is glue: [`src/worker.ts`](src/worker.ts) passes requests and clicks to
 
 ## Run and deploy
 
-`pnpm install`, then `pnpm exec alchemy dev`. On a laptop, set `CONVEX_DEPLOYMENT` to any
-deployment of the Convex team that holds the Alchemy state.
+`pnpm install`, then `pnpm exec alchemy dev`.
 
 [Alchemy](https://alchemy.run) deploys from GitHub Actions: a push to `main` deploys production, and
 each pull request gets a preview Worker that goes away when it closes. See
